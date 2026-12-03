@@ -1,5 +1,9 @@
 # Pesquisa automatizada — etapa M1
 
+> **Update (Dec 3, 2026):** this repository shows the first version (Nov 2, 2026). An audit of this system, including a rebuilt and smaller architecture that completed a real end-to-end run with a local LLM, is published as an open-access preprint: https://doi.org/10.5281/zenodo.24785071
+>
+> **Atualização (03/12/2026):** este repositório mostra a primeira versão (02/11/2026). A auditoria deste sistema, com uma arquitetura nova e menor que fez uma corrida real completa com um LLM local, foi publicada como preprint de acesso aberto: https://doi.org/10.5281/zenodo.24785071
+
 **Reprodução cega e verificada por contrato de uma etapa computacional publicada por um modelo de linguagem local de 9B: arquitetura e estudo de caso**
 
 *Blinded, contract-verified reproduction of a published computational step by a local 9B language model: architecture and case study*
