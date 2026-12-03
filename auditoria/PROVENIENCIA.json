@@ -1,6 +1,6 @@
 {
   "schema": "pesquisa-automatizada-proveniencia/1",
-  "criado_em_utc": "2026-12-03T14:25:00Z",
+  "criado_em_utc": "2026-12-03T14:18:44Z",
   "descricao": "Copia publica da auditoria da etapa M1, acrescentada como historico ao repositorio publico do M1, no pacote essencial escolhido em 03/12/2026: artigo, folha de produto, fatos e programa de reconstrucao dos textos. Nenhum codigo do sistema.",
   "repositorio_de_trabalho": "repositorio privado do projeto, commit 758f7c45b8d817903451b90012d4de257c91d7c0",
   "arquivos": [
@@ -81,5 +81,5 @@
     "tudo o que as regras de cegamento protegem, inclusive a resposta de referencia, o resultado da corrida e a comparacao"
   ],
   "revisao": "Varredura de dados sensiveis (e-mails, servidores, caminhos de sistema, chaves, identificadores de sessao) sem ocorrencias, exceto o e-mail de contato, cuja publicacao foi autorizada. Textos e PDFs identicos aos aprovados e aos publicados no Zenodo (sha256). Reconstrucao conferida por fatos/reconstruir_textos.py.",
-  "atualizado_em_utc": "2026-12-03T14:25:00Z"
+  "atualizado_em_utc": "2026-12-03T14:28:32Z"
 }

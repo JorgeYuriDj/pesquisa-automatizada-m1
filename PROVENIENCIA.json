@@ -575,5 +575,5 @@
   }
  ],
  "revisao": "v2: correcoes da varredura independente CX-PUB-M1-01, -02 e -03 (identificador do executor, caminhos da instalacao privada, log bruto e mencao a outra frente privada). v3: preprint versao 1 (autor, declaracoes, aprovacao do autor, suplemento em PDF e CITATION.cff), a partir do commit privado f7bc9b1. v4: DOI do Zenodo no README e no CITATION.cff; README explicita a excecao dos dados de autoria (CX-PREPRINT-V1-OBS-01).",
- "atualizado_em_utc": "2026-12-03T14:30:00Z"
+ "atualizado_em_utc": "2026-12-03T14:28:32Z"
 }
