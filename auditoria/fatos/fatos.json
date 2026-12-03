@@ -1,0 +1,286 @@
+{
+ "commit_fixado": "bc8aa47db791ccf454881a7fa636a160f0887309",
+ "fatos": {
+  "a1_antes": {
+   "en": "59",
+   "fonte": "docs/auditoria-m1/aceleracao/medicao.json @ bc8aa47db791",
+   "metodo": "metas_processo.A1.antes",
+   "pt": "59",
+   "valor": 59
+  },
+  "a1_depois": {
+   "en": "29",
+   "fonte": "docs/auditoria-m1/aceleracao/medicao.json @ bc8aa47db791",
+   "metodo": "metas_processo.A1.depois",
+   "pt": "29",
+   "valor": 29
+  },
+  "a1_meta": {
+   "en": "15",
+   "fonte": "docs/auditoria-m1/aceleracao/medicao.json @ bc8aa47db791",
+   "metodo": "metas_processo.A1.meta",
+   "pt": "15",
+   "valor": 15
+  },
+  "a2_antes": {
+   "en": "16",
+   "fonte": "docs/auditoria-m1/aceleracao/medicao.json @ bc8aa47db791",
+   "metodo": "metas_processo.A2.antes",
+   "pt": "16",
+   "valor": 16
+  },
+  "a2_depois_f51": {
+   "en": "18",
+   "fonte": "docs/auditoria-m1/aceleracao/medicao.json @ bc8aa47db791",
+   "metodo": "metas_processo.A2.depois_categorias_F51",
+   "pt": "18",
+   "valor": 18
+  },
+  "a2_inventario": {
+   "en": "49",
+   "fonte": "docs/auditoria-m1/aceleracao/medicao.json @ bc8aa47db791",
+   "metodo": "metas_processo.A2.depois_inventario",
+   "pt": "49",
+   "valor": 49
+  },
+  "a2_meta": {
+   "en": "4",
+   "fonte": "docs/auditoria-m1/aceleracao/medicao.json @ bc8aa47db791",
+   "metodo": "metas_processo.A2.meta",
+   "pt": "4",
+   "valor": 4
+  },
+  "a3_antes": {
+   "en": "3",
+   "fonte": "docs/auditoria-m1/aceleracao/medicao.json @ bc8aa47db791",
+   "metodo": "metas_processo.A3.antes.pausas",
+   "pt": "3",
+   "valor": 3
+  },
+  "a3_antes_min": {
+   "en": "125",
+   "fonte": "docs/auditoria-m1/aceleracao/medicao.json @ bc8aa47db791",
+   "metodo": "metas_processo.A3.antes.minutos",
+   "pt": "125",
+   "valor": 125
+  },
+  "a3_depois": {
+   "en": "0",
+   "fonte": "docs/auditoria-m1/aceleracao/medicao.json @ bc8aa47db791",
+   "metodo": "metas_processo.A3.depois",
+   "pt": "0",
+   "valor": 0
+  },
+  "a4_antes_h": {
+   "en": "23.2",
+   "fonte": "docs/auditoria-m1/aceleracao/medicao.json @ bc8aa47db791",
+   "metodo": "metas_processo.A4.antes_segundos / 3600, 1 casa",
+   "pt": "23,2",
+   "valor": 23.156666666666666
+  },
+  "a4_meta_h": {
+   "en": "4",
+   "fonte": "docs/auditoria-m1/aceleracao/medicao.json @ bc8aa47db791",
+   "metodo": "metas_processo.A4.meta_segundos / 3600, sem casas",
+   "pt": "4",
+   "valor": 4.0
+  },
+  "a5_grupos": {
+   "en": "4",
+   "fonte": "docs/auditoria-m1/aceleracao/medicao.json @ bc8aa47db791",
+   "metodo": "metas_processo.A5.grupos_candidatos",
+   "pt": "4",
+   "valor": 4
+  },
+  "corrida_s": {
+   "en": "558",
+   "fonte": "docs/auditoria-m1/aceleracao/medicao.json @ bc8aa47db791",
+   "metodo": "execucao.depois.corrida_intervalo_segundos",
+   "pt": "558",
+   "valor": 558
+  },
+  "data_corrida": {
+   "en": "December 2, 2026",
+   "fonte": "docs/auditoria-m1/aceleracao/medicao.json @ bc8aa47db791",
+   "metodo": "execucao.depois.inicio_utc, data UTC",
+   "pt": "2 de dezembro de 2026",
+   "valor": "2026-12-02"
+  },
+  "data_inicio_janela": {
+   "en": "November 30, 2026",
+   "fonte": "docs/auditoria-m1/aceleracao/medicao.json @ bc8aa47db791",
+   "metodo": "janela.inicio, data UTC",
+   "pt": "30 de novembro de 2026",
+   "valor": "2026-11-30"
+  },
+  "erros_corrigidos_ext": {
+   "en": "ten",
+   "fonte": "docs/auditoria-m1/aceleracao/medicao.json @ bc8aa47db791",
+   "metodo": "metas_reducao.corrigir.vermelho_antes_verde_depois; por extenso",
+   "pt": "dez",
+   "valor": 10
+  },
+  "erros_total_ext": {
+   "en": "eleven",
+   "fonte": "docs/auditoria-m1/aceleracao/medicao.json @ bc8aa47db791",
+   "metodo": "metas_reducao.corrigir.meta, denominador de \"n/n\"; por extenso",
+   "pt": "onze",
+   "valor": 11
+  },
+  "esperas_h": {
+   "en": "32.9",
+   "fonte": "docs/auditoria-m1/aceleracao/medicao.json @ bc8aa47db791",
+   "metodo": "metas_processo.A4.lacunas_com_motivo_segundos / 3600, 1 casa",
+   "pt": "32,9",
+   "valor": 32.94222222222222
+  },
+  "fecho_antes": {
+   "en": "9,653",
+   "fonte": "docs/auditoria-m1/aceleracao/medicao.json @ bc8aa47db791",
+   "metodo": "metas_reducao.simplificar.antes_linhas",
+   "pt": "9.653",
+   "valor": 9653
+  },
+  "fecho_depois": {
+   "en": "9,745",
+   "fonte": "docs/auditoria-m1/aceleracao/medicao.json @ bc8aa47db791",
+   "metodo": "metas_reducao.simplificar.depois_linhas",
+   "pt": "9.745",
+   "valor": 9745
+  },
+  "fecho_meta": {
+   "en": "3,380",
+   "fonte": "docs/auditoria-m1/aceleracao/medicao.json @ bc8aa47db791",
+   "metodo": "metas_reducao.simplificar.meta_linhas",
+   "pt": "3.380",
+   "valor": 3380
+  },
+  "janela_h": {
+   "en": "47.6",
+   "fonte": "docs/auditoria-m1/aceleracao/medicao.json @ bc8aa47db791",
+   "metodo": "metas_processo.A4.janela_total_segundos_aproximada / 3600, 1 casa",
+   "pt": "47,6",
+   "valor": 47.57944444444445
+  },
+  "m1_fracao_exec": {
+   "en": "3.6%",
+   "fonte": "docs/auditoria-m1/aceleracao/gargalos-medicao.json @ bc8aa47db791",
+   "metodo": "execucao_do_modelo.fracao_da_janela x 100, 1 casa, com %",
+   "pt": "3,6%",
+   "valor": 3.5700000000000003
+  },
+  "m1_janela_h": {
+   "en": "26.4",
+   "fonte": "docs/auditoria-m1/aceleracao/gargalos-medicao.json @ bc8aa47db791",
+   "metodo": "escopo.duracao_segundos / 3600, 1 casa",
+   "pt": "26,4",
+   "valor": 26.39
+  },
+  "m1r_s": {
+   "en": "737",
+   "fonte": "docs/auditoria-m1/aceleracao/medicao.json @ bc8aa47db791",
+   "metodo": "execucao.antes_corrida_M1_07_segundos, sem casas",
+   "pt": "737",
+   "valor": 737.0
+  },
+  "meta_arquivos": {
+   "en": "10",
+   "fonte": "docs/auditoria-m1/aceleracao/medicao.json @ bc8aa47db791",
+   "metodo": "metas_reducao.so_o_necessario.meta_arquivos",
+   "pt": "10",
+   "valor": 10
+  },
+  "meta_linhas": {
+   "en": "4,100",
+   "fonte": "docs/auditoria-m1/aceleracao/medicao.json @ bc8aa47db791",
+   "metodo": "metas_reducao.so_o_necessario.meta_linhas",
+   "pt": "4.100",
+   "valor": 4100
+  },
+  "orig_arquivos": {
+   "en": "37",
+   "fonte": "docs/auditoria-m1/aceleracao/medicao.json @ bc8aa47db791",
+   "metodo": "metas_reducao.so_o_necessario.antes_arquivos",
+   "pt": "37",
+   "valor": 37
+  },
+  "orig_linhas": {
+   "en": "16,666",
+   "fonte": "docs/auditoria-m1/aceleracao/medicao.json @ bc8aa47db791",
+   "metodo": "metas_reducao.so_o_necessario.antes_linhas",
+   "pt": "16.666",
+   "valor": 16666
+  },
+  "pausa_min": {
+   "en": "30",
+   "fonte": "docs/auditoria-m1/aceleracao/politica-decisoes.json @ bc8aa47db791",
+   "metodo": "metas_processo.A3.o_que, regex \">= (\\d+) min\"",
+   "pt": "30",
+   "valor": 30
+  },
+  "rodada_cpu_s": {
+   "en": "308",
+   "fonte": "docs/auditoria-m1/aceleracao/medicao.json @ bc8aa47db791",
+   "metodo": "execucao.depois.qualificacao_intervalo_segundos (rodada CPU; na F5.1 chamada de qualificacao)",
+   "pt": "308",
+   "valor": 308
+  },
+  "t4_erro": {
+   "en": "6",
+   "fonte": "coord/inbox/claude/am-v2-candidata5-janela-t4-resposta.json @ bc8aa47db791",
+   "metodo": "t4.estados.ERROR, igual a t4.classe_A_esperada.ERROR (erros previstos)",
+   "pt": "6",
+   "valor": 6
+  },
+  "t4_fail": {
+   "en": "11",
+   "fonte": "coord/inbox/claude/am-v2-candidata5-janela-t4-resposta.json @ bc8aa47db791",
+   "metodo": "t4.estados.FAIL, igual a t4.classe_A_esperada.FAIL (falhas previstas)",
+   "pt": "11",
+   "valor": 11
+  },
+  "t4_mutacoes": {
+   "en": "57",
+   "fonte": "docs/auditoria-m1/aceleracao/medicao.json @ bc8aa47db791",
+   "metodo": "garantias.G1.comparacao_integral, regex \"(\\d+)/(\\d+) mutacoes\"",
+   "pt": "57",
+   "valor": 57
+  },
+  "t4_ok": {
+   "en": "332",
+   "fonte": "coord/inbox/claude/am-v2-candidata5-janela-t4-resposta.json @ bc8aa47db791",
+   "metodo": "t4.estados.ok (IDs no estado ok; todos os 349 IDs iguais ao estado esperado, delta vazio)",
+   "pt": "332",
+   "valor": 332
+  },
+  "t4_testes": {
+   "en": "349",
+   "fonte": "docs/auditoria-m1/aceleracao/medicao.json @ bc8aa47db791",
+   "metodo": "garantias.G1.comparacao_integral, regex \"(\\d+) IDs sem delta\"",
+   "pt": "349",
+   "valor": 349
+  },
+  "temas_erros_ext": {
+   "en": "nine",
+   "fonte": "docs/auditoria-m1/achados/LISTA-DE-ERROS.md @ bc8aa47db791",
+   "metodo": "contagem dos titulos \"### N.\" da lista de erros; por extenso",
+   "pt": "nove",
+   "valor": 9
+  },
+  "v2_arquivos": {
+   "en": "12",
+   "fonte": "docs/auditoria-m1/aceleracao/medicao.json @ bc8aa47db791",
+   "metodo": "metas_reducao.so_o_necessario.depois.arquivos",
+   "pt": "12",
+   "valor": 12
+  },
+  "v2_linhas": {
+   "en": "10,502",
+   "fonte": "docs/auditoria-m1/aceleracao/medicao.json @ bc8aa47db791",
+   "metodo": "metas_reducao.so_o_necessario.depois.linhas",
+   "pt": "10.502",
+   "valor": 10502
+  }
+ },
+ "schema": "fatos-artigo-auditoria/1"
+}

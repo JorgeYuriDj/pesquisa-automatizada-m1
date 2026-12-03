@@ -1,0 +1,85 @@
+{
+  "schema": "pesquisa-automatizada-proveniencia/1",
+  "criado_em_utc": "2026-12-03T14:25:00Z",
+  "descricao": "Copia publica da auditoria da etapa M1, acrescentada como historico ao repositorio publico do M1, no pacote essencial escolhido em 03/12/2026: artigo, folha de produto, fatos e programa de reconstrucao dos textos. Nenhum codigo do sistema.",
+  "repositorio_de_trabalho": "repositorio privado do projeto, commit 758f7c45b8d817903451b90012d4de257c91d7c0",
+  "arquivos": [
+    {
+      "arquivo": "README.md",
+      "origem": "escrito para esta copia publica",
+      "sha256": "c614650eb425b5cec9c7048226236a75dced597bd2b2d5b9e04bcfe9e8655012"
+    },
+    {
+      "arquivo": "artigo/en/ARTIGO-AUDITORIA-en.fonte.md",
+      "origem": "docs/auditoria-m1/artigo/ARTIGO-AUDITORIA-en.fonte.md @ 758f7c45b8d817903451b90012d4de257c91d7c0",
+      "sha256": "c7ba6c395072db8c5a26a651530e3f1d31b75935b8a5fba63d10c46156a4642e"
+    },
+    {
+      "arquivo": "artigo/en/ARTIGO-AUDITORIA-en.md",
+      "origem": "docs/auditoria-m1/artigo/ARTIGO-AUDITORIA-en.md @ 758f7c45b8d817903451b90012d4de257c91d7c0 (texto aprovado para publicacao; identico ao arquivo publicado no Zenodo (10.5281/zenodo.24785071), conferido pelo sha256 e pelo md5 do registro)",
+      "sha256": "ccfa40d5af3cbf840e26a540fb18fe3463220984a916d443054e9363a04424dc"
+    },
+    {
+      "arquivo": "artigo/en/Correa-2026-agentic-AI-audit-EN.pdf",
+      "origem": "gerado do texto aprovado em ingles; identico ao arquivo publicado no Zenodo (10.5281/zenodo.24785071), conferido pelo sha256 e pelo md5 do registro",
+      "sha256": "b1560a3b32b89a597d4a0b2fee85f61ae24e0a876fa402f074cea94b73eb678d"
+    },
+    {
+      "arquivo": "artigo/pt/ARTIGO-AUDITORIA-pt.fonte.md",
+      "origem": "docs/auditoria-m1/artigo/ARTIGO-AUDITORIA-pt.fonte.md @ 758f7c45b8d817903451b90012d4de257c91d7c0",
+      "sha256": "84c3092b2661360ed284b7f616d7cdb394c6505ce708e5e2d296c0d9b1d9c0b2"
+    },
+    {
+      "arquivo": "artigo/pt/ARTIGO-AUDITORIA-pt.md",
+      "origem": "docs/auditoria-m1/artigo/ARTIGO-AUDITORIA-pt.md @ 758f7c45b8d817903451b90012d4de257c91d7c0 (texto aprovado para publicacao; identico ao arquivo publicado no Zenodo (10.5281/zenodo.24785071), conferido pelo sha256 e pelo md5 do registro)",
+      "sha256": "6ef26c881579fc101ab56a23310796cd4d62f9f907c1ecdacd2d86faa1b9dab3"
+    },
+    {
+      "arquivo": "artigo/pt/Correa-2026-agentic-AI-audit-PT.pdf",
+      "origem": "gerado do texto aprovado em portugues; identico ao arquivo publicado no Zenodo (10.5281/zenodo.24785071), conferido pelo sha256 e pelo md5 do registro",
+      "sha256": "002c4aac57e892dbafab66b90603e3b9859c37fa9c6e1f2f7c716c503678ed23"
+    },
+    {
+      "arquivo": "fatos/fatos.json",
+      "origem": "docs/auditoria-m1/artigo/fatos/fatos.json @ 758f7c45b8d817903451b90012d4de257c91d7c0",
+      "sha256": "04f5a7b095458beb2417cdbe718663c9764b9b595ad6f0cfdf26ad0e79aacacc"
+    },
+    {
+      "arquivo": "fatos/permitidos.json",
+      "origem": "docs/auditoria-m1/artigo/fatos/permitidos.json @ 758f7c45b8d817903451b90012d4de257c91d7c0",
+      "sha256": "21c7bf78d826424c3818a54b7958f550df125a3c8356b6028b1fb99e6d151e51"
+    },
+    {
+      "arquivo": "fatos/reconstruir_textos.py",
+      "origem": "escrito para esta copia publica",
+      "sha256": "329afae83880028ee337efd12346c3db145bed6351705cf26ff29a25f2eae2a9"
+    },
+    {
+      "arquivo": "fatos/renderizar.py",
+      "origem": "docs/auditoria-m1/artigo/fatos/renderizar.py @ 758f7c45b8d817903451b90012d4de257c91d7c0 (referencia; roda so no repositorio privado, onde reextrai os fatos)",
+      "sha256": "7ca2c43aaa4b621bba6d01f84535044380d16c035d7f1cc1c087525d4e77855c"
+    },
+    {
+      "arquivo": "produto/FOLHA-DE-PRODUTO.fonte.md",
+      "origem": "docs/auditoria-m1/produto/FOLHA-DE-PRODUTO.fonte.md @ 758f7c45b8d817903451b90012d4de257c91d7c0",
+      "sha256": "87c896ae1af6e9a7072b7cd4599744c217827ae770d40c7270b898c1cbc11e78"
+    },
+    {
+      "arquivo": "produto/FOLHA-DE-PRODUTO.md",
+      "origem": "docs/auditoria-m1/produto/FOLHA-DE-PRODUTO.md @ 758f7c45b8d817903451b90012d4de257c91d7c0 (aprovada como evidencia do passo F7.2)",
+      "sha256": "5795f8546a69ca29946f7d3c9d83090303278e9236b90103c34f6faf4f05eaef"
+    }
+  ],
+  "excluidos_da_copia_publica": [
+    "codigo do sistema e da arquitetura nova (copia reduzida)",
+    "programa de passos, checklist, regras de coordenacao e portas de conferencia",
+    "blocos de instalacao, scripts e qualquer dado do servidor",
+    "atos e aprovacoes assinados, chaves e registros de assinatura",
+    "pedidos e respostas entre os assistentes de IA e registros de sessao",
+    "dados brutos de medicao, relatorio interno e indice de artefatos",
+    "programa de extracao dos fatos (le arquivos privados) e filtro editorial",
+    "tudo o que as regras de cegamento protegem, inclusive a resposta de referencia, o resultado da corrida e a comparacao"
+  ],
+  "revisao": "Varredura de dados sensiveis (e-mails, servidores, caminhos de sistema, chaves, identificadores de sessao) sem ocorrencias, exceto o e-mail de contato, cuja publicacao foi autorizada. Textos e PDFs identicos aos aprovados e aos publicados no Zenodo (sha256). Reconstrucao conferida por fatos/reconstruir_textos.py.",
+  "atualizado_em_utc": "2026-12-03T14:25:00Z"
+}

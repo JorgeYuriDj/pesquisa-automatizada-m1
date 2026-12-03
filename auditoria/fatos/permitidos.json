@@ -1,0 +1,34 @@
+{
+ "schema": "fatos-artigo-auditoria-permitidos/1",
+ "permitidos": [
+  {
+   "trecho": "[1]",
+   "categoria": "referencia",
+   "motivo": "numero da referencia 1 da lista"
+  },
+  {
+   "trecho": "[2]",
+   "categoria": "referencia",
+   "motivo": "numero da referencia 2 da lista"
+  },
+  {
+   "trecho": "[3]",
+   "categoria": "referencia",
+   "motivo": "numero da referencia 3 da lista"
+  },
+  {
+   "trecho": "Qwen3.5-9B",
+   "categoria": "nome_proprio",
+   "motivo": "nome do modelo de linguagem local da corrida (arquivo Qwen3.5-9B-Q4_K_M.gguf no bloco da corrida; docs/ARQUITETURA_LOCAL.md, pesos abertos)"
+  }
+ ],
+ "padroes": [],
+ "referencias_sha256": {
+  "e858ab32fbe9f55e64a03ac6aac7049c6f9fc04406e524803b5c42264e1957a8": "[1] Cemri, M. e outros. Why Do Multi-Agent LLM Systems Fail? arXiv:2503.13657, 2025.",
+  "4d84d498ec610da812a9e3d52645ae6761f4ea961e4a76608fa218a5ac004342": "[2] Zhu, Y. e outros. Establishing Best Practices for Building Rigorous Agentic Benchmarks. arXiv:2507.02825, 2025.",
+  "e3f941a8bc9ed5a6be64320fcf64434c07e8e95b0fd15b7ddc70c0fbca42f0fa": "[1] Cemri, M. et al. Why Do Multi-Agent LLM Systems Fail? arXiv:2503.13657, 2025.",
+  "f43c9a2113d64bbfa9edc3f8da376990e82870efb0e5d877e48e72aa08ac00b8": "[2] Zhu, Y. et al. Establishing Best Practices for Building Rigorous Agentic Benchmarks. arXiv:2507.02825, 2025.",
+  "402e005710549ebb01df5c0666a208dff0d8e4f2ea7216490fcbc36f4692593a": "[3] Wei, J. e outros. From AI for Science to Agentic Science: A Survey on Autonomous Scientific Discovery. arXiv:2508.14111, 2025.",
+  "c3e413a9c75e87a24e000b5c6961a53d512a42cfe9dc6bf129b976d479a11ba1": "[3] Wei, J. et al. From AI for Science to Agentic Science: A Survey on Autonomous Scientific Discovery. arXiv:2508.14111, 2025."
+ }
+}

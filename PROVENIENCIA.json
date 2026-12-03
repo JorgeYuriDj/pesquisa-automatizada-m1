@@ -21,7 +21,7 @@
   },
   {
    "arquivo": "README.md",
-   "sha256": "bc737a8764f8046b7da306cc2a01d8e9dea49361da020808108469a272e3fc23",
+   "sha256": "26f88108d06e53af7764cb39b60273d972fb33925f6e0cd08feb6859b7590b1a",
    "origem": "escrito para esta copia publica"
   },
   {
@@ -575,5 +575,5 @@
   }
  ],
  "revisao": "v2: correcoes da varredura independente CX-PUB-M1-01, -02 e -03 (identificador do executor, caminhos da instalacao privada, log bruto e mencao a outra frente privada). v3: preprint versao 1 (autor, declaracoes, aprovacao do autor, suplemento em PDF e CITATION.cff), a partir do commit privado f7bc9b1. v4: DOI do Zenodo no README e no CITATION.cff; README explicita a excecao dos dados de autoria (CX-PREPRINT-V1-OBS-01).",
- "atualizado_em_utc": "2026-12-03T14:05:00Z"
+ "atualizado_em_utc": "2026-12-03T14:30:00Z"
 }
